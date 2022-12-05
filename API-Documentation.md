@@ -52,8 +52,8 @@ Call an API function.
 <br>`args` is an `object[]` array
 <br>returns an `object`
 
-## LoadsonAPI namespace
-### LoadsonAPI.Coroutines
+# LoadsonAPI namespace
+## LoadsonAPI.Coroutines
 To save you the hustle of creating a GameObject, component etc. and calling a Coroutine, you can simply use the Coroutines class.
 <br><br>
 ```cs
@@ -69,7 +69,7 @@ LoadsonAPI.Coroutines.StopCoroutine(coroutine);
 Equivalent of Unity's `MonoBehaviour.StopCoroutine()` function
 <br>`coroutine` is `UnityEngine.Coroutine`
 
-### LoadsonAPI.MenuEntry
+## LoadsonAPI.MenuEntry
 **(this documentation can also be found in Visual Studio IntelliCode/IntelliSense)**
 <br>Loadson has a custom main menu section, where every mod can register sub-category buttons that call a lambda function on click.
 <br><br>
@@ -92,7 +92,7 @@ LoadsonAPI.MenuEntry.UpdateMenuEntry(list);
 ```
 Equivalent of successive calling of `.RemoveMenuEntry();` and `.AddMenuEntry(list);` functions.
 
-### LoadsonAPI.PrefabManager
+## LoadsonAPI.PrefabManager
 Instance basic props.
 The following functions all have the same effect (creating an instance), just different objects:
 - `.NewPistol();`
