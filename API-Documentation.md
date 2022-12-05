@@ -52,6 +52,13 @@ Call an API function.
 <br>`args` is an `object[]` array
 <br>returns an `object`
 
+## Loadson.Console
+There is only one available function:
+```cs
+Loadson.Console.Log(string);
+```
+Log a string to the internal console and `log` file
+
 # LoadsonAPI namespace
 ## LoadsonAPI.Coroutines
 To save you the hustle of creating a GameObject, component etc. and calling a Coroutine, you can simply use the Coroutines class.
