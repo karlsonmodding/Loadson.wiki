@@ -35,7 +35,7 @@ Unity's `OnGUI()` function. You can use this to render Unity ImGUI
 ```cs
 LoadAsset<T>(name);
 ```
-Loads an asset from your asset bundle. (see [compiling your mod])
+Loads an asset from your asset bundle. (see [Compiling your mod](Compiling-your-mod), [Asset bundles](Asset-bundles))
 <br><br>
 ```cs
 AddAPIFunction(name, execute);
