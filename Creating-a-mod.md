@@ -30,4 +30,4 @@ public class Main : Mod
 }
 ```
 
-Now, you can take a look at the [API Hub]
+Now, you can take a look at the [API Documentation](API-Documentation) and [Compiling your mod](Compiling-your-mod)
