@@ -1,7 +1,7 @@
 ## Welcome to the Loadson wiki!
 
 Don't know how to install Loadson?
-> Check the [tutorial](../Installing-and-running-Loadson)
+> Check the [tutorial](Installing-and-running-Loadson)
 
 Want to make a mod?
 > There's a [wiki page]
