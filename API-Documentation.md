@@ -28,8 +28,9 @@ public override void OnGUI() { }
 ```
 Unity's `OnGUI()` function. You can use this to render Unity ImGUI
 <br><br>
-### Instance base functions (this documentation can also be found in Visual Studio IntelliCode/IntelliSense)
-Additionally, the Loadson.Mod base class gives you three more methods you can call on your instance:
+### Instance base functions
+**(this documentation can also be found in Visual Studio IntelliCode/IntelliSense)**
+<br>Additionally, the Loadson.Mod base class gives you three more methods you can call on your instance:
 <br><br>
 ```cs
 LoadAsset<T>(name);
@@ -68,8 +69,9 @@ LoadsonAPI.Coroutines.StopCoroutine(coroutine);
 Equivalent of Unity's `MonoBehaviour.StopCoroutine()` function
 <br>`coroutine` is `UnityEngine.Coroutine`
 
-### LoadsonAPI.MenuEntry (this documentation can also be found in Visual Studio IntelliCode/IntelliSense)
-Loadson has a custom main menu section, where every mod can register sub-category buttons that call a lambda function on click.
+### LoadsonAPI.MenuEntry
+**(this documentation can also be found in Visual Studio IntelliCode/IntelliSense)**
+<br>Loadson has a custom main menu section, where every mod can register sub-category buttons that call a lambda function on click.
 <br><br>
 ```cs
 LoadsonAPI.MenuEntry.AddMenuEntry(list);
