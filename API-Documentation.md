@@ -1,0 +1,107 @@
+# Loadson namespace
+## Loadson.Mod
+### Overrides
+There 5 override functions you can add:
+<br><br>
+```cs
+public override void OnEnable() { }
+```
+Gets called when your mod loads
+<br><br>
+```cs
+public override void OnDisable() { }
+```
+Equivalent of Unity's `OnApplicationQuit()`
+<br><br>
+```cs
+public override void Update(float deltaTime) { }
+```
+Unity's `Update()` function, passing the `Time.deltaTime` value
+<br><br>
+```cs
+public override void FixedUpdate(float fixedDeltaTime) { }
+```
+Unity's `FixedUpdate()` function, passing the `Time.fixedDeltaTime` value
+<br><br>
+```cs
+public override void OnGUI() { }
+```
+Unity's `OnGUI()` function. You can use this to render Unity ImGUI
+<br><br>
+### Instance base functions (this documentation can also be found in Visual Studio IntelliCode/IntelliSense)
+Additionally, the Loadson.Mod base class gives you three more methods you can call on your instance:
+<br><br>
+```cs
+LoadAsset<T>(name);
+```
+Loads an asset from your asset bundle. (see [compiling your mod])
+<br><br>
+```cs
+AddAPIFunction(name, execute);
+```
+Create an API function.
+<br>**Be careful to include a prefix in your API functios, and try to respect the `guid.function_name` format**
+<br>**Additionally, see [writing a good API]**
+<br>`execute` is a lambda taking in an `object[]` array and returning an `object`
+<br><br>
+```cs
+CallAPIFunction(name, args);
+```
+Call an API function.
+<br>`args` is an `object[]` array
+<br>returns an `object`
+
+## LoadsonAPI namespace
+### LoadsonAPI.Coroutines
+To save you the hustle of creating a GameObject, component etc. and calling a Coroutine, you can simply use the Coroutines class.
+<br><br>
+```cs
+LoadsonAPI.Coroutines.StartCoroutine(coroutine);
+```
+Equivalent of Unity's `MonoBehaviour.StartCoroutine()` function
+<br>`coroutine` is an IEnumerator
+<br>returns `UnityEngine.Coroutine`
+<br><br>
+```cs
+LoadsonAPI.Coroutines.StopCoroutine(coroutine);
+```
+Equivalent of Unity's `MonoBehaviour.StopCoroutine()` function
+<br>`coroutine` is `UnityEngine.Coroutine`
+
+### LoadsonAPI.MenuEntry (this documentation can also be found in Visual Studio IntelliCode/IntelliSense)
+Loadson has a custom main menu section, where every mod can register sub-category buttons that call a lambda function on click.
+<br><br>
+```cs
+LoadsonAPI.MenuEntry.AddMenuEntry(list);
+```
+Create the category for your mod.
+<br>`list` is `List<(string, Action)>` consisting of sub-category buttons `(name, onclick)`
+> `onclick` is `Action` (void lambda with no args)
+
+<br>
+
+```cs
+LoadsonAPI.MenuEntry.RemoveMenuEntry();
+```
+Removes your mod's category
+<br><br>
+```cs
+LoadsonAPI.MenuEntry.UpdateMenuEntry(list);
+```
+Equivalent of successive calling of `.RemoveMenuEntry();` and `.AddMenuEntry(list);` functions.
+
+### LoadsonAPI.PrefabManager
+Instance basic props.
+The following functions all have the same effect (creating an instance), just different objects:
+- `.NewPistol();`
+- `.NewAk47();` (Uzzi)
+- `.NewShotgun();`
+- `.NewBoomer();`
+- `.NewGrappler();` (fixed red dot)
+- `.NewDummyGrappler();` (red dot is not fixed, use it to give to enemies / display)
+- `.NewTable();` (fixed legs)
+- `.NewBarrel();`
+- `.NewLocker();`
+- `.NewScreen();` (the monitor object)
+- `.NewEnemy();` (keep in mind that this is originally instanced from Tutorial)
+- `.NewMilk();`
