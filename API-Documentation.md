@@ -81,10 +81,11 @@ Equivalent of Unity's `MonoBehaviour.StopCoroutine()` function
 <br>Loadson has a custom main menu section, where every mod can register sub-category buttons that call a lambda function on click.
 <br><br>
 ```cs
-LoadsonAPI.MenuEntry.AddMenuEntry(list);
+LoadsonAPI.MenuEntry.AddMenuEntry(list [,name]);
 ```
 Create the category for your mod.
 <br>`list` is `List<(string, Action)>` consisting of sub-category buttons `(name, onclick)`
+<br>`name` is optional. Display name of category
 > `onclick` is `Action` (void lambda with no args)
 
 <br>
@@ -95,9 +96,18 @@ LoadsonAPI.MenuEntry.RemoveMenuEntry();
 Removes your mod's category
 <br><br>
 ```cs
-LoadsonAPI.MenuEntry.UpdateMenuEntry(list);
+LoadsonAPI.MenuEntry.UpdateMenuEntry(list [,name]);
 ```
 Equivalent of successive calling of `.RemoveMenuEntry();` and `.AddMenuEntry(list);` functions.
+<br>`name` is optional. Display name of category
+
+## LoadsonAPI.ImGUI_WID
+Unity ImGUI windowId dispatcher.
+```cs
+LoadsonAPI.ImGUI_WID.GetWindowId();
+```
+Use this in your OnEnable (or other calls from within) to set window id's, so they're unique and don't override accidentally.
+Returns the next unique windowId.
 
 ## LoadsonAPI.PrefabManager
 Instance basic props.
