@@ -124,3 +124,6 @@ The following functions all have the same effect (creating an instance), just di
 - `.NewScreen();` (the monitor object)
 - `.NewEnemy();` (keep in mind that this is originally instanced from Tutorial)
 - `.NewMilk();`
+- `.NewCube();`
+- `.BounceMaterial();`
+- `.NewGlass();`
