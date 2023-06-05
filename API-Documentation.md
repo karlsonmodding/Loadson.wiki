@@ -127,3 +127,10 @@ The following functions all have the same effect (creating an instance), just di
 - `.NewCube();`
 - `.BounceMaterial();`
 - `.NewGlass();`
+
+## LoadsonAPI.DiscordAPI
+Loadson's interface with Discord. This documentation is also available in IntelliSense/IntelliCode
+- `.Discord` the Discord interface
+- `.User` the Discord user
+- `.Bearer` the Discord Bearer for authentication
+- `.HasDiscord` check if the user has Discord installed
