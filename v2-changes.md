@@ -1,6 +1,8 @@
 # Preface
 It's been a long time since i worked on this project and I decided to re-write the whole injection process because the old one wasn't very reliable. It suddenly stopped working, so a fix was needed.
 
+Here I explain the architecture differences from v1 to v2, and the whole injection process.
+
 # Main change
 Loadson now uses UnityDoorstop instead of MInject to load the Kernel
 
@@ -30,8 +32,14 @@ The injection process is just a bit complicated, because we need to wait for the
 
 Other than that it's just normal C# Reflection.
 
+# Launch Flags
+The kernel looks for the following flags: (which can be passed by creating a shortcut, or running from CMD like `Karlson.exe -vanilla`)
+- `-vanilla`: This simply exits the Kernel immediately and Karlson resumes running normally (vanilla)
+- `-silent`: This flags tells the Kernel to jump directly to injecting, skipping the `Launcher.exe`
+- `-debug`: This tells the Kernel not to Update Check, because you (or me) are running custom files.
+
 # Kernel Auto-update
-The kernel now auto-updates, because this functionality is needed.
+The kernel now auto-updates, because this functionality is needed. (Kernel update isn't skipped by the `-debug` flag)
 
 With the old structure, the Bootstrapper would take care of everything, but now the Kernel is kind of the Bootstrapper
 
@@ -62,3 +70,8 @@ You can still enable/disable mods from the Launcher screen.
 
 # Why did I make this article?
 Because I wanted to be more transparent to the community, which probably don't have the time to look into the code and understand the whole process that happens behind the scenes for Loadson.
+
+# Final words
+I hope that v2 won't be as buggy as v1
+
+Also if you have any questions, don't hesitate to ping me ( @devilexe3 ) on the modding channel and ask me.
