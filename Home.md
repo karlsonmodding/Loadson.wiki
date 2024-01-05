@@ -1,5 +1,7 @@
 ## Welcome to the Loadson wiki!
 
+[List of v2 changes](v2-changes)
+
 Don't know how to install Loadson?
 > Check the [tutorial](Installing-and-running-Loadson)
 
