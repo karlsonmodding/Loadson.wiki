@@ -68,6 +68,8 @@ The in-game mod disable button was removed. This is because I think not a lot of
 
 You can still enable/disable mods from the Launcher screen.
 
+Also brand new feature, Loadson now allows natively running UnityExplorer. If you want to do so check the [wiki page for it](Using-UnityExplorer)
+
 # Why did I make this article?
 Because I wanted to be more transparent to the community, which probably don't have the time to look into the code and understand the whole process that happens behind the scenes for Loadson.
 
