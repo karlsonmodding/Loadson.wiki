@@ -51,6 +51,12 @@ CallAPIFunction(name, args);
 Call an API function.
 <br>`args` is an `object[]` array
 <br>returns an `object`
+<br><br>
+```cs
+GetUserFilesFolder()
+```
+Get User Files directory where you can store any files.
+<br>returns a `string`
 
 ## Loadson.Console
 There is only one available function:
@@ -58,6 +64,14 @@ There is only one available function:
 Loadson.Console.Log(string);
 ```
 Log a string to the internal console and `log` file
+
+## Loadson.Preferences
+There is only one available function:
+```cs
+Loadson.Preferences.GetPreferences()
+```
+Get your set preferences. All modifications to the dictionary are automatically saved. You can use it to store different key,value pairs for configuration
+<br>returns a `Dictionary<string, string>`
 
 # LoadsonAPI namespace
 ## LoadsonAPI.Coroutines
@@ -100,6 +114,14 @@ LoadsonAPI.MenuEntry.UpdateMenuEntry(list [,name]);
 ```
 Equivalent of successive calling of `.RemoveMenuEntry();` and `.AddMenuEntry(list);` functions.
 <br>`name` is optional. Display name of category
+
+## LoadsonAPI.TimerText
+Utility class for displaying custom text under the timer
+```cs
+LoadsonAPI.TimerText.AddText(text)
+```
+Add text below the in-game timer. **You can only use this method in your `OnEnable()` method**
+<br>`text` is string lambda (no parameters, returns a string) (eg. `()=>"Hello, world!"` ; This way you can show dynamic text)
 
 ## LoadsonAPI.ImGUI_WID
 Unity ImGUI windowId dispatcher.
