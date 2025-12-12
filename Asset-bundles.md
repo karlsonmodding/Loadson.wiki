@@ -1,6 +1,6 @@
 # Asset bundles
 Loadson allows you to load external assets.
-<br>For this you will need **Unity 2019.2.6f1** [found here](https://unity.com/releases/editor/archive#download-archive-2019)
+<br>For this you will need **Unity 2019.2.6f1** [found here](https://unity.com/releases/editor/whats-new/2019.2.6f1) ([Unity Hud Link](unityhub://2019.2.6f1/fe82a0e88406))
 
 Then create a new 3d Unity Project with the newly installed version.
 
