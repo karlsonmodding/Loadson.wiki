@@ -38,21 +38,6 @@ LoadAsset<T>(name);
 Loads an asset from your asset bundle. (see [Compiling your mod](Compiling-your-mod), [Asset bundles](Asset-bundles))
 <br><br>
 ```cs
-AddAPIFunction(name, execute);
-```
-Create an API function.
-<br>**Be careful to include a prefix in your API functios, and try to respect the `guid.function_name` format**
-<br>**Additionally, see [writing a good API]**
-<br>`execute` is a lambda taking in an `object[]` array and returning an `object`
-<br><br>
-```cs
-CallAPIFunction(name, args);
-```
-Call an API function.
-<br>`args` is an `object[]` array
-<br>returns an `object`
-<br><br>
-```cs
 GetUserFilesFolder()
 ```
 Get User Files directory where you can store any files.
@@ -112,7 +97,7 @@ Removes your mod's category
 ```cs
 LoadsonAPI.MenuEntry.UpdateMenuEntry(list [,name]);
 ```
-Equivalent of successive calling of `.RemoveMenuEntry();` and `.AddMenuEntry(list);` functions.
+Instantly updates your menu (even if it's open). You can use this to create togglable settings or other such things.
 <br>`name` is optional. Display name of category
 
 ## LoadsonAPI.TimerText
